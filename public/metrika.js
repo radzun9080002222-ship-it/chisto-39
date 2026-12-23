@@ -1,5 +1,5 @@
 (function () {
-  var id = 114964026; // Dedicated city counter; configured owner verified by cityctl.
+  var id = 115360950; // Dedicated city counter; configured owner verified by cityctl.
   if (!id) return;
   window.ym = window.ym || function () { (window.ym.a = window.ym.a || []).push(arguments); };
   window.ym.l = Date.now();

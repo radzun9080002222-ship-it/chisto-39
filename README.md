@@ -1,6 +1,6 @@
 # Вершина — Чисто · Калининград
 
-https://chisto-39.ru/ · GitHub Pages через Actions, ветка main.
+https://chisto039.ru/ · GitHub Pages через Actions, ветка main.
 
 Локально: `pnpm install --frozen-lockfile`, `pnpm run build`. Перед публикацией проверяются собственный счётчик и код Вебмастера. Запуск рекламы в этот репозиторий не входит.
 
